@@ -89,7 +89,9 @@
     "title_tel": "Inserisci un numero valido (es. +39 340 1234567)",
     "label_msg": "Messaggio:",
     "ph_msg": "Scrivi qui il messaggio...",
-    "btn_submit": "Invia"
+    "btn_submit": "Invia",
+    "where_title": "Dove Siamo",
+    "open_maps": "Apri nell'app Mappe"
   },
   "cookie": {
     "meta_desc": "Cookie Policy di JDLed Illuminazione (Project Lux): informazioni sui cookie utilizzati e gestione rapida delle tue preferenze di navigazione.",

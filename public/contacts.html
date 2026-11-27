@@ -26,6 +26,7 @@
     <script src="/js/main.js" defer></script>
     <script src="/js/i18n.js" defer></script>
     <script src="/js/contacts.js" defer></script>
+    <script src="/js/maps.js" defer></script>
 </head>
 <body class="contacts" data-i18n-page-title="contacts.page_title" data-i18n-meta-desc="contacts.meta_desc">
     <div include-html="/header.html"></div>
@@ -79,6 +80,34 @@
                     <button type="submit" data-i18n="contacts.btn_submit">Invia</button>
                     <p id="form-msg"></p>
                 </form>
+            </div>
+
+            <div class="map-wrapper">
+                <h3 data-i18n="contacts.where_title">Dove Siamo</h3>
+
+                <iframe
+                    title="Mappa JDLed Illuminazione - Cornedo Vicentino"
+                    src="https://maps.google.com/maps?q=JDLed%20Illuminazione%2C%20Via%20Monte%20Cimone%2015%2Fb%2C%2036073%20Cornedo%20Vicentino%20VI&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="360"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+                <div class="map-actions">
+                    <a
+                        id="smart-maps-link"
+                        href="https://www.google.com/maps/search/?api=1&query=JDLed+Illuminazione,+Via+Monte+Cimone+15/b,+36073+Cornedo+Vicentino+VI"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="map-open-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span data-i18n="contacts.open_maps">Apri nell'app Mappe</span>
+                    </a>
+                </div>
             </div>
         </div>
     </main>

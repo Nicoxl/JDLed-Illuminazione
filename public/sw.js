@@ -1,4 +1,4 @@
-const CACHE_NAME = 'offline-cache-v10';
+const CACHE_NAME = 'offline-cache-v11';
 
 const FILES_TO_CACHE = [
     '/',
@@ -18,6 +18,7 @@ const FILES_TO_CACHE = [
     '/js/menu.js',
     '/js/i18n.js',
     '/js/cookie-consent.js',
+    '/js/maps.js',
     '/lang/it.json',
     '/lang/en.json'
 ];
