@@ -296,6 +296,61 @@ a[href^="mailto:"]:hover {
     box-shadow: 0 2px 6px rgba(182, 123, 13, 0.2);
 }
 
+/* Blocco Orari dentro .contacts-info */
+.contacts-hours {
+    margin-top: 1.25rem;
+    padding: 1.15rem 1.25rem;
+    background-color: rgba(255, 250, 245, 0.75);
+    border: 1px solid rgba(182, 123, 13, 0.22);
+    border-radius: 8px;
+}
+
+.contacts-hours-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #b67b0d;
+    margin: 0 0 0.8rem 0;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid rgba(182, 123, 13, 0.2);
+}
+
+.contacts-hours-list {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.contacts-hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    font-size: 1.12rem;
+    line-height: 1.4;
+}
+
+.contacts-hours-row dt {
+    font-weight: 600;
+    color: #4a3f35;
+    white-space: nowrap;
+}
+
+.contacts-hours-row dd {
+    margin: 0;
+    text-align: right;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.contacts-hours-note {
+    margin: 0.7rem 0 0 0;
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #6b5b4b;
+}
+
 /* =========================================
    MOBILE CONTATTI
    ========================================= */
@@ -364,6 +419,26 @@ a[href^="mailto:"]:hover {
         padding: 0.8rem 1.2rem;
         margin-top: 1.2rem;
     }
+
+    .contacts-hours {
+        padding: 1rem 1.05rem;
+    }
+
+    .contacts-hours-title {
+        font-size: 1.15rem;
+    }
+
+    .contacts-hours-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.2rem;
+        font-size: 1.05rem;
+    }
+
+    .contacts-hours-row dd {
+        text-align: left;
+    }
+
 
     #form-msg {
         font-size: 0.95rem;
