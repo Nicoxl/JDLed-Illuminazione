@@ -21,19 +21,24 @@ async function includeHTML() {
         }
     }));
 
-    aggiornaAnno();
     evidenziaPaginaAttiva();
 
     // Ri-applica sempre le traduzioni dopo che header e footer sono stati inseriti nel DOM
     if (window.JDLedI18n && typeof window.JDLedI18n.getLang === 'function') {
         window.JDLedI18n.setLang(window.JDLedI18n.getLang());
     }
+
+    // Aggiorna l'anno dopo i18n così non viene sovrascritto
+    aggiornaAnno();
 }
 
 function aggiornaAnno() {
     const spanAnno = document.getElementById('current-year');
     if (spanAnno) {
-        spanAnno.innerText = new Date().getFullYear();
+        const startYear = 2026;
+        const currentYear = new Date().getFullYear();
+        spanAnno.textContent =
+            currentYear > startYear ? `${startYear} - ${currentYear}` : `${startYear}`;
     }
 }
 
